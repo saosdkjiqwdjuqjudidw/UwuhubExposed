@@ -1,0 +1,2532 @@
+local RunService = game:GetService("RunService")
+local GuiService = game:GetService("GuiService")
+local SoundService = game:GetService("SoundService")
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local TeleportService = game:GetService("TeleportService")
+local UserInputService = game:GetService("UserInputService")
+local ContextActionService = game:GetService("ContextActionService")
+local RbxAnalyticsService = game:GetService("RbxAnalyticsService")
+local HttpService = game:GetService("HttpService")
+local Lighting = game:GetService("Lighting")
+local MemStorageService = game:GetService("MemStorageService")
+local HapticService = game:GetService("HapticService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ProximityPromptService = game:GetService("ProximityPromptService")
+IB_ENCSTR = function(...) end
+IB_INLINE = function(...) end
+IB_NO_VIRTUALIZE = function(...) end
+IB_PRECHECK = function(...) end
+IB_CRASH = function(...) end
+
+filtergc("function", {
+	IgnoreExecutor = true,
+	Constants = {
+		"UsingMoveCustom"
+	}
+}, false)
+
+getgenv().UWURemoteAccess = {
+	InvokeRemote = function(...) end,
+	["invoke-remote"] = function(...) end,
+	["fire-remote"] = function(...) end,
+	FireRemote = function(...) end,
+	Find = function(...) end,
+	UsedToolError = "No existing wrapper was found in this caller.",
+	ResolveRemote = function(...) end,
+	Version = 1,
+	["use-item"] = function(...) end,
+	UseItem = function(...) end,
+	UseTool = function(...) end,
+	GetUsedTool = function(...) end,
+	PrepareItem = function(...) end
+}
+
+getgenv().UWUAPI = {
+	InvokeRemote = function(...) end,
+	["invoke-remote"] = function(...) end,
+	["fire-remote"] = function(...) end,
+	FireRemote = function(...) end,
+	Find = function(...) end,
+	UsedToolError = "No existing wrapper was found in this caller.",
+	ResolveRemote = function(...) end,
+	Version = 1,
+	["use-item"] = function(...) end,
+	UseItem = function(...) end,
+	UseTool = function(...) end,
+	GetUsedTool = function(...) end,
+	PrepareItem = function(...) end
+}
+getgenv()._UwUHubLoadingCleanup = function(...) end
+
+local ScreenGui3 = Instance.new("ScreenGui")
+
+HttpService:GenerateGUID(false)
+ScreenGui3.Name = "74081E49-BFB9-4DB9-AF74-B645042EA138"
+ScreenGui3.IgnoreGuiInset = true
+ScreenGui3.ResetOnSpawn = false
+ScreenGui3.DisplayOrder = 2147483647
+ScreenGui3.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local Frame3 = Instance.new("Frame")
+
+HttpService:GenerateGUID(false)
+Frame3.Name = "A9FC591F-506B-4584-85F2-06DF4BBAD9AA"
+Frame3.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame3.Position = UDim2.new(0.5, 0, 0.5, 0)
+Frame3.Size = UDim2.new(0, 280, 0, 130)
+Frame3.BackgroundTransparency = 1
+Frame3.BorderSizePixel = 0
+Frame3.Active = false
+Frame3.Parent = ScreenGui3
+
+local TextLabel = Instance.new("TextLabel")
+
+HttpService:GenerateGUID(false)
+TextLabel.Name = "DDA3A95E-8092-41EF-8093-4621E6B3AC75"
+TextLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+TextLabel.Position = UDim2.new(0.5, 0, 0, 26)
+TextLabel.Size = UDim2.new(1, -20, 0, 30)
+TextLabel.BackgroundTransparency = 1
+TextLabel.Font = Enum.Font.GothamBold
+TextLabel.Text = "UwU Hub Loading"
+TextLabel.TextColor3 = Color3.new(0.93333334, 0.8862745, 1)
+TextLabel.TextSize = 22
+TextLabel.TextScaled = true
+TextLabel.Parent = Frame3
+
+local UITextSizeConstraint = Instance.new("UITextSizeConstraint")
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#27272a"),
+	TabBackground = Color3.fromHex("#141416"),
+	DialogBackground = Color3.fromHex("#101012"),
+	Text = Color3.fromHex("#ffffff"),
+	PopupBackground = Color3.fromHex("#101012"),
+	ToggleActive = Color3.fromHex("#bb86fc"),
+	Dialog = Color3.fromHex("#101012"),
+	Placeholder = Color3.fromHex("#777777"),
+	Name = "UwU Purple",
+	Toggle = Color3.fromHex("#bb86fc"),
+	Button = Color3.fromHex("#252529"),
+	Background = Color3.fromHex("#0d0d0e"),
+	Icon = Color3.fromHex("#bb86fc"),
+	Accent = Color3.fromHex("#18181b")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#2a2e37"),
+	Text = Color3.fromHex("#e6e6e6"),
+	ToggleActive = Color3.fromHex("#4f8cff"),
+	Placeholder = Color3.fromHex("#6b7280"),
+	Name = "Dark",
+	Toggle = Color3.fromHex("#4f8cff"),
+	Button = Color3.fromHex("#23262e"),
+	Background = Color3.fromHex("#16181d"),
+	Icon = Color3.fromHex("#9aa4b2"),
+	Accent = Color3.fromHex("#4f8cff")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#ff2a6d"),
+	Text = Color3.fromHex("#d1f7ff"),
+	ToggleActive = Color3.fromHex("#05d9e8"),
+	Placeholder = Color3.fromHex("#7a5c9e"),
+	Name = "Cyberpunk",
+	Toggle = Color3.fromHex("#05d9e8"),
+	Button = Color3.fromHex("#190b3a"),
+	Background = Color3.fromHex("#0d0221"),
+	Icon = Color3.fromHex("#05d9e8"),
+	Accent = Color3.fromHex("#ff2a6d")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#44475a"),
+	Text = Color3.fromHex("#f8f8f2"),
+	ToggleActive = Color3.fromHex("#50fa7b"),
+	Placeholder = Color3.fromHex("#6272a4"),
+	Name = "Dracula",
+	Toggle = Color3.fromHex("#50fa7b"),
+	Button = Color3.fromHex("#343746"),
+	Background = Color3.fromHex("#282a36"),
+	Icon = Color3.fromHex("#bd93f9"),
+	Accent = Color3.fromHex("#bd93f9")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#292e42"),
+	Text = Color3.fromHex("#c0caf5"),
+	ToggleActive = Color3.fromHex("#bb9af7"),
+	Placeholder = Color3.fromHex("#565f89"),
+	Name = "Tokyo Night",
+	Toggle = Color3.fromHex("#bb9af7"),
+	Button = Color3.fromHex("#24283b"),
+	Background = Color3.fromHex("#1a1b26"),
+	Icon = Color3.fromHex("#7aa2f7"),
+	Accent = Color3.fromHex("#7aa2f7")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#ff71ce"),
+	Text = Color3.fromHex("#ffffff"),
+	ToggleActive = Color3.fromHex("#05ffa1"),
+	Placeholder = Color3.fromHex("#b967ff"),
+	Name = "Vaporwave",
+	Toggle = Color3.fromHex("#05ffa1"),
+	Button = Color3.fromHex("#2d0a4e"),
+	Background = Color3.fromHex("#1a0033"),
+	Icon = Color3.fromHex("#01cdfe"),
+	Accent = Color3.fromHex("#ff71ce")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#3a3a3f"),
+	Text = Color3.fromHex("#f5f0e1"),
+	ToggleActive = Color3.fromHex("#d4af37"),
+	Placeholder = Color3.fromHex("#8a8574"),
+	Name = "Onyx Gold",
+	Toggle = Color3.fromHex("#d4af37"),
+	Button = Color3.fromHex("#17171a"),
+	Background = Color3.fromHex("#0b0b0d"),
+	Icon = Color3.fromHex("#d4af37"),
+	Accent = Color3.fromHex("#d4af37")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#4a0f18"),
+	Text = Color3.fromHex("#ffe8ea"),
+	ToggleActive = Color3.fromHex("#c1121f"),
+	Placeholder = Color3.fromHex("#8c5a62"),
+	Name = "Blood Moon",
+	Toggle = Color3.fromHex("#c1121f"),
+	Button = Color3.fromHex("#20090d"),
+	Background = Color3.fromHex("#120608"),
+	Icon = Color3.fromHex("#ff3b57"),
+	Accent = Color3.fromHex("#ff3b57")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#3d2530"),
+	Text = Color3.fromHex("#ffe9ef"),
+	ToggleActive = Color3.fromHex("#fb6f92"),
+	Placeholder = Color3.fromHex("#9c7284"),
+	Name = "Rose",
+	Toggle = Color3.fromHex("#fb6f92"),
+	Button = Color3.fromHex("#241419"),
+	Background = Color3.fromHex("#1a1015"),
+	Icon = Color3.fromHex("#ff8fab"),
+	Accent = Color3.fromHex("#ff8fab")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#22402b"),
+	Text = Color3.fromHex("#e8f5e9"),
+	ToggleActive = Color3.fromHex("#66bb6a"),
+	Placeholder = Color3.fromHex("#6b8f75"),
+	Name = "Plant",
+	Toggle = Color3.fromHex("#66bb6a"),
+	Button = Color3.fromHex("#16241a"),
+	Background = Color3.fromHex("#0f1a12"),
+	Icon = Color3.fromHex("#66bb6a"),
+	Accent = Color3.fromHex("#4caf50")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#451a1a"),
+	Text = Color3.fromHex("#ffe5e5"),
+	ToggleActive = Color3.fromHex("#ff4d4d"),
+	Placeholder = Color3.fromHex("#a35c5c"),
+	Name = "Red",
+	Toggle = Color3.fromHex("#ff4d4d"),
+	Button = Color3.fromHex("#22090a"),
+	Background = Color3.fromHex("#150607"),
+	Icon = Color3.fromHex("#ff4d4d"),
+	Accent = Color3.fromHex("#ff4d4d")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#2a2d5c"),
+	Text = Color3.fromHex("#e6e8ff"),
+	ToggleActive = Color3.fromHex("#7c86ff"),
+	Placeholder = Color3.fromHex("#6d72a8"),
+	Name = "Indigo",
+	Toggle = Color3.fromHex("#7c86ff"),
+	Button = Color3.fromHex("#161838"),
+	Background = Color3.fromHex("#0e0f24"),
+	Icon = Color3.fromHex("#7c86ff"),
+	Accent = Color3.fromHex("#7c86ff")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#17475c"),
+	Text = Color3.fromHex("#e3f7ff"),
+	ToggleActive = Color3.fromHex("#38bdf8"),
+	Placeholder = Color3.fromHex("#6aa5bd"),
+	Name = "Sky",
+	Toggle = Color3.fromHex("#38bdf8"),
+	Button = Color3.fromHex("#0c2531"),
+	Background = Color3.fromHex("#071a24"),
+	Icon = Color3.fromHex("#38bdf8"),
+	Accent = Color3.fromHex("#38bdf8")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#322653"),
+	Text = Color3.fromHex("#f0e9ff"),
+	ToggleActive = Color3.fromHex("#a78bfa"),
+	Placeholder = Color3.fromHex("#8574b0"),
+	Name = "Violet",
+	Toggle = Color3.fromHex("#a78bfa"),
+	Button = Color3.fromHex("#1d1630"),
+	Background = Color3.fromHex("#140f22"),
+	Icon = Color3.fromHex("#a78bfa"),
+	Accent = Color3.fromHex("#a78bfa")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#3f331a"),
+	Text = Color3.fromHex("#fff7e0"),
+	ToggleActive = Color3.fromHex("#fbbf24"),
+	Placeholder = Color3.fromHex("#a08f6a"),
+	Name = "Amber",
+	Toggle = Color3.fromHex("#fbbf24"),
+	Button = Color3.fromHex("#241c0c"),
+	Background = Color3.fromHex("#1a1408"),
+	Icon = Color3.fromHex("#fbbf24"),
+	Accent = Color3.fromHex("#fbbf24")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#1b3d2d"),
+	Text = Color3.fromHex("#e6fff5"),
+	ToggleActive = Color3.fromHex("#34d399"),
+	Placeholder = Color3.fromHex("#6a9c85"),
+	Name = "Emerald",
+	Toggle = Color3.fromHex("#34d399"),
+	Button = Color3.fromHex("#0c2118"),
+	Background = Color3.fromHex("#07160f"),
+	Icon = Color3.fromHex("#34d399"),
+	Accent = Color3.fromHex("#34d399")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#1e2a3d"),
+	Text = Color3.fromHex("#dbe7f5"),
+	ToggleActive = Color3.fromHex("#60a5fa"),
+	Placeholder = Color3.fromHex("#64748b"),
+	Name = "Midnight",
+	Toggle = Color3.fromHex("#60a5fa"),
+	Button = Color3.fromHex("#111827"),
+	Background = Color3.fromHex("#0a0e17"),
+	Icon = Color3.fromHex("#60a5fa"),
+	Accent = Color3.fromHex("#60a5fa")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#521a1e"),
+	Text = Color3.fromHex("#ffe9ea"),
+	ToggleActive = Color3.fromHex("#e63946"),
+	Placeholder = Color3.fromHex("#a35f63"),
+	Name = "Crimson",
+	Toggle = Color3.fromHex("#e63946"),
+	Button = Color3.fromHex("#22090b"),
+	Background = Color3.fromHex("#170607"),
+	Icon = Color3.fromHex("#e63946"),
+	Accent = Color3.fromHex("#e63946")
+})
+
+Library:AddTheme({
+	Outline = Color3.fromHex("#d9d9de"),
+	Text = Color3.fromHex("#1a1a1d"),
+	ToggleActive = Color3.fromHex("#6c5ce7"),
+	Placeholder = Color3.fromHex("#8a8a90"),
+	Name = "Light",
+	Toggle = Color3.fromHex("#6c5ce7"),
+	Button = Color3.fromHex("#e8e8ec"),
+	Background = Color3.fromHex("#f5f5f7"),
+	Icon = Color3.fromHex("#333338"),
+	Accent = Color3.fromHex("#6c5ce7")
+})
+Library:SetTheme("Onyx Gold")
+
+HttpService:GenerateGUID(false)
+
+local Window = Library:CreateWindow({
+	User = {
+		Enabled = true,
+		Callback = function(value) end,
+		Anonymous = false
+	},
+	SideBarWidth = 200,
+	ScrollBarEnabled = false,
+	MaxSize = Vector2.new(850, 560),
+	Resizable = true,
+	HideSearchBar = true,
+	Folder = "E0DD4F1A-6EE5-4CED-86AE-D667FF2EECBF",
+	BackgroundImageTransparency = 0,
+	Title = "https://github.com/stormzdev/image-archive/blob/main/uwu-text.png?raw=true",
+	Transparent = false,
+	MinSize = Vector2.new(560, 350),
+	Background = "https://raw.githubusercontent.com/stormzdev/image-archive/refs/heads/main/background.png",
+	Theme = "Onyx Gold",
+	Size = UDim2.new(0, 580, 0, 460)
+})
+Window:SetToggleKey(Enum.KeyCode.G)
+Window:EditOpenButton({
+	StrokeThickness = 1.5,
+	Title = "https://github.com/stormzdev/image-archive/blob/main/uwu-text.png?raw=true",
+	Draggable = true,
+	Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, Color3.new(0.72156864, 0.5254902, 0.043137256)),
+		ColorSequenceKeypoint.new(0.5, Color3.new(0.83137256, 0.6862745, 0.21568628)),
+		ColorSequenceKeypoint.new(1, Color3.new(1, 0.8784314, 0.4))
+	}),
+	Enabled = true,
+	OnlyMobile = false,
+	CornerRadius = UDim.new(0, 16)
+})
+Window.Tab = function(...) end
+
+local Tab = Window:Tab({
+	Title = "Main",
+	Icon = "house"
+})
+
+Tab:Paragraph({
+	ImageSize = 20,
+	Image = "terminal",
+	Title = "Executor",
+	Desc = "Potassium\nsUNC: Loading...\nUNC: Loading..."
+})
+
+Tab:Paragraph({
+	ImageSize = 20,
+	Image = "activity",
+	Title = "Status",
+	Desc = "<font color=\"#e8bc6d\">Loading...</font>"
+})
+
+Tab:Paragraph({
+	ImageSize = 20,
+	Image = "calendar-days",
+	Title = "Last Update",
+	Desc = "Loading..."
+})
+Tab:Divider()
+Tab:Paragraph({
+	ImageSize = 20,
+	Image = "scroll-text",
+	Title = "Update Logs",
+	Desc = "Loading..."
+})
+Tab:Select()
+
+task.spawn(function()
+	request({
+		Url = "https://weao.xyz/api/status/exploits",
+		Method = "GET",
+		Headers = {
+			["User-Agent"] = "WEAO-3PService",
+			Accept = "application/json"
+		}
+	})
+
+	HttpService:JSONDecode("[{\"_id\":\"67d6005efa8c791236079278\",\"title\":\"Potassium\",\"version\":\"2.7.6\",\"updatedDate\":\"12/25/2026 at 2:21 PM UTC\",\"uncStatus\":true,\"free\":false,\"detected\":true,\"rbxversion\":\"version-52ce6b53b208434f\"" --[[+37637 bytes]])
+	UserInputService:GetPlatform()
+end)
+
+task.spawn(function()
+	game:HttpGet("https://pastefy.app/JrTD8FdJ/raw", true)
+end)
+
+local MultiSection = Window:Tab({
+	Title = "Games",
+	Icon = "layout-grid"
+}):MultiSection({
+	Sections = {
+		{
+			"RLGL",
+			"https://github.com/stormzdev/image-archive/blob/main/red-light-green-light.png?raw=true",
+			Title = "Red Light Green Light"
+		},
+		{
+			"Dalgona",
+			"https://github.com/stormzdev/image-archive/blob/main/dalgona.png?raw=true",
+			Title = "Dalgona"
+		},
+		{
+			"Pentathlon",
+			"https://github.com/stormzdev/image-archive/blob/main/pentathlon.png?raw=true",
+			Title = "Pentathlon"
+		},
+		{
+			"Lights Out",
+			"https://github.com/stormzdev/image-archive/blob/main/lights-out.png?raw=true",
+			Title = "Lights Out"
+		},
+		{
+			"Hide & Seek",
+			"https://github.com/stormzdev/image-archive/blob/main/hide-and-seek.png?raw=true",
+			Title = "Hide And Seek"
+		},
+		{
+			"Tug Of War",
+			"https://github.com/stormzdev/image-archive/blob/main/tug-of-war.png?raw=true",
+			Title = "Tug Of War"
+		},
+		{
+			"Jump Rope",
+			"https://github.com/stormzdev/image-archive/blob/main/jump-rope.png?raw=true",
+			Title = "Jump Rope"
+		},
+		{
+			"Glass Bridge",
+			"https://github.com/stormzdev/image-archive/blob/main/glass-bridge.png?raw=true",
+			Title = "Glass Bridge"
+		},
+		{
+			"Mingle",
+			"https://github.com/stormzdev/image-archive/blob/main/mingle.png?raw=true",
+			Title = "Mingle"
+		},
+		{
+			"Sky & Squid Game",
+			"https://github.com/stormzdev/image-archive/blob/main/squid-game.png?raw=true",
+			Title = "Sky & Squid Game"
+		}
+	}
+})
+
+MultiSection.RLGL:Button({
+	Title = "TP To End",
+	Callback = function(value2)
+		task.spawn(function()
+			local Sound = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound.Name = "8894E628-FAA8-407B-8D04-C46395F7BEF6"
+			Sound.Parent = workspace.CurrentCamera
+			Sound:Play()
+
+			Sound.Ended:Connect(function(...)
+				Sound:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Red Light Green Light is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.RLGL:Button({
+	Title = "TP To Start",
+	Callback = function(value3)
+		task.spawn(function()
+			local Sound2 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound2.Name = "36A44D1D-8C47-454A-AFA3-65F7DDD96170"
+			Sound2.Parent = workspace.CurrentCamera
+			Sound2:Play()
+
+			Sound2.Ended:Connect(function(...)
+				Sound2:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Red Light Green Light is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.RLGL:Button({
+	Title = "Remove Injury",
+	Callback = function(value4)
+		task.spawn(function()
+			local Sound3 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound3.Name = "092ED93B-0C01-4CD4-9F57-27BFC148A47B"
+			Sound3.Parent = workspace.CurrentCamera
+			Sound3:Play()
+
+			Sound3.Ended:Connect(function(...)
+				Sound3:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Red Light Green Light is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.RLGL:Button({
+	Title = "Anti Crawl",
+	Callback = function(value5)
+		task.spawn(function()
+			local Sound4 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound4.Name = "044C5B4C-7FE2-40BE-BEA6-4E8E157974BB"
+			Sound4.Parent = workspace.CurrentCamera
+			Sound4:Play()
+
+			Sound4.Ended:Connect(function(...)
+				Sound4:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Red Light Green Light is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.RLGL:Toggle({
+	Title = "Freeze On Red Light",
+	Callback = function(value6)
+		task.spawn(function()
+			for iteration9 = 1, 59 do
+				task.wait(0.1)
+			end
+		end)
+	end
+})
+
+MultiSection.RLGL:Toggle({
+	Title = "Auto TP End Last Second",
+	Callback = function(value7)
+		task.spawn(function()
+			for iteration10 = 1, 7 do
+				task.wait(1)
+			end
+		end)
+	end
+})
+
+MultiSection.Dalgona:Button({
+	Title = "Auto Complete Dalgona",
+	Callback = function(value8)
+		task.spawn(function()
+			local Sound5 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound5.Name = "06FE5C38-2FAF-4011-86FD-3846867B9595"
+			Sound5.Parent = workspace.CurrentCamera
+			Sound5:Play()
+
+			Sound5.Ended:Connect(function(...)
+				Sound5:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "dalgona isnt running right now",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Dalgona:Button({
+	Title = "Auto Complete Dalgona V2",
+	Callback = function(value9)
+		task.spawn(function()
+			local Sound6 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound6.Name = "8C81768C-FF7F-4239-AD38-3C9682EB5947"
+			Sound6.Parent = workspace.CurrentCamera
+			Sound6:Play()
+
+			Sound6.Ended:Connect(function(...)
+				Sound6:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "focus Roblox before starting Dalgona V2",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Dalgona:Toggle({
+	Title = "One Click Complete",
+	Callback = function(value10)
+		RunService.RenderStepped:Connect(function(...) end)
+	end
+})
+
+getgenv()._UwUDalgonaLastChanceGuard = {
+	Enabled = false,
+	Update = function(...) end,
+	State = "disabled",
+	Destroy = function(...) end,
+	ChanceBound = false,
+	Scans = 0,
+	Rewinds = 0,
+	Bound = false,
+	SetEnabled = function(...) end,
+	ChanceResets = 0
+}
+
+MultiSection.Dalgona:Toggle({
+	Callback = function(value11)
+		RunService:BindToRenderStep("_UwUDalgonaLastChanceGuard", 0, function(...) end)
+		RunService:UnbindFromRenderStep("_UwUDalgonaLastChanceGuard")
+		getgenv()._UwUDalgonaLastChanceGuard = nil
+	end,
+	Default = false,
+	Title = "Anti-Crack Dalgona"
+})
+
+MultiSection.Dalgona:Toggle({
+	Title = "Free Lighter",
+	Callback = function(value12)
+		Players.LocalPlayer:SetAttribute("HasLighter", true)
+	end
+})
+
+MultiSection.Dalgona:Toggle({
+	Title = "Auto Relax",
+	Callback = function(value13)
+		task.spawn(function()
+			for iteration11 = 1, 7 do
+				task.wait(1)
+			end
+		end)
+	end
+})
+
+MultiSection.Pentathlon:Button({
+	Title = "Auto Complete Ddakji",
+	Callback = function(value14)
+		task.spawn(function()
+			local Sound7 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound7.Name = "1CF60966-DE98-4796-986B-86E9922F3F94"
+			Sound7.Parent = workspace.CurrentCamera
+			Sound7:Play()
+
+			Sound7.Ended:Connect(function(...)
+				Sound7:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Pentathlon is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Pentathlon:Button({
+	Title = "Auto Complete Flying Stone",
+	Callback = function(value15)
+		task.spawn(function()
+			local Sound8 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound8.Name = "C76148FA-A2A1-4288-861A-5CCFE35E0621"
+			Sound8.Parent = workspace.CurrentCamera
+			Sound8:Play()
+
+			Sound8.Ended:Connect(function(...)
+				Sound8:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Pentathlon is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Pentathlon:Button({
+	Title = "Auto Gonggi (Spam This)",
+	Callback = function(value16)
+		task.spawn(function()
+			local Sound9 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound9.Name = "8BD37C5C-F29C-44E7-ADA8-C89183DF64DD"
+			Sound9.Parent = workspace.CurrentCamera
+			Sound9:Play()
+
+			Sound9.Ended:Connect(function(...)
+				Sound9:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Pentathlon is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Pentathlon:Button({
+	Title = "Auto Complete Spinning Top",
+	Callback = function(value17)
+		task.spawn(function()
+			local Sound10 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound10.Name = "4A382BC0-0240-49AA-93C2-EA00EDBFFDA1"
+			Sound10.Parent = workspace.CurrentCamera
+			Sound10:Play()
+
+			Sound10.Ended:Connect(function(...)
+				Sound10:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Pentathlon is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Pentathlon:Button({
+	Title = "Auto Complete Jegi",
+	Callback = function(value18)
+		task.spawn(function()
+			local Sound11 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound11.Name = "0BBEDFAF-FED3-45CA-9DBB-A33C8AD0EF77"
+			Sound11.Parent = workspace.CurrentCamera
+			Sound11:Play()
+
+			Sound11.Ended:Connect(function(...)
+				Sound11:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Pentathlon is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Lights Out"]:Button({
+	Title = "TP To Roof",
+	Callback = function(value19)
+		task.spawn(function()
+			local Sound12 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound12.Name = "7278365F-A8EB-463F-A9A1-C484B09AAFAC"
+			Sound12.Parent = workspace.CurrentCamera
+			Sound12:Play()
+
+			Sound12.Ended:Connect(function(...)
+				Sound12:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Lights Out is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Lights Out"]:Toggle({
+	Title = "ESP All",
+	Callback = function(value20)
+		task.spawn(function()
+			for iteration12 = 1, 4 do
+				task.wait(2)
+			end
+		end)
+	end
+})
+
+MultiSection["Lights Out"]:Toggle({
+	Title = "Dash Assist",
+	Callback = function(value21)
+		Players.LocalPlayer.Character.Humanoid.Animator.AnimationPlayed:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+	end
+})
+
+MultiSection["Lights Out"]:Toggle({
+	Title = "Auto TP Roof Health Under 30",
+	Callback = function(value22)
+		task.spawn(function()
+			for iteration13 = 1, 13 do
+				task.wait(0.5)
+			end
+		end)
+	end
+})
+
+MultiSection["Lights Out"]:Toggle({
+	Title = "Full Bright",
+	Callback = function(value23)
+		_G.LightsOutFullBrightEnabled = value23
+		_G.LightsOutFullBrightCacheThread = true
+
+		task.spawn(function()
+			_G.CachedBrightObjects = {}
+			workspace.DescendantAdded:Connect(function(...) end)
+
+			for iteration14 = 1, 4 do
+				task.wait(2)
+			end
+		end)
+
+		local connection7 = RunService.RenderStepped:Connect(function(...) end)
+
+		_G.LightsOutFullBrightRenderThread = connection7
+	end
+})
+
+local overlapParams3 = OverlapParams.new()
+overlapParams3.FilterType = Enum.RaycastFilterType.Include
+overlapParams3.RespectCanCollide = false
+overlapParams3.MaxParts = 0
+
+getgenv()._UwUHideAndSeekAutoDodge = {
+	Hitboxes = {},
+	TryDodge = function(...) end,
+	CheckHitboxes = function(...) end,
+	SaveSetting = function(...) end,
+	RetryAt = 0,
+	Attempts = 0,
+	ValuesConnections = {},
+	UntrackHitbox = function(...) end,
+	NextSettingAttempt = 0,
+	SetEnabled = function(...) end,
+	EnsureSetting = function(...) end,
+	BindEffects = function(...) end,
+	Detections = 0,
+	TrackHitbox = function(...) end,
+	RoundConnections = {},
+	TouchesCharacter = function(...) end,
+	Destroy = function(...) end,
+	BindValues = function(...) end,
+	EffectsConnections = {},
+	Enabled = false,
+	Connections = {},
+	SettingAttempts = 0,
+	Handled = {},
+	Destroyed = false,
+	Coalesced = 0,
+	SyncRound = function(...) end,
+	RoundActive = false,
+	FinishRound = function(...) end,
+	ReleaseAction = function(...) end,
+	CoverThreat = function(...) end,
+	Generation = 0,
+	ClearHitboxes = function(...) end,
+	PrepareDodge = function(...) end,
+	GetReadyCharacter = function(...) end,
+	Report = function(...) end
+}
+
+getgenv()._UwUHideAndSeekStairsButtons = {
+	ValuesConnections = {},
+	Connections = {},
+	Destroy = function(...) end,
+	GuiConnections = {},
+	Destroyed = false,
+	SetEnabled = function(...) end,
+	Enabled = false
+}
+
+MultiSection["Hide & Seek"]:Toggle({
+	Flag = "hideAndSeekStairsButtonsEnabled",
+	Callback = function(value24) end,
+	Title = "TP Stairs Buttons",
+	Default = false
+})
+
+MultiSection["Hide & Seek"]:Button({
+	Title = "Auto Escape",
+	Callback = function(value25)
+		task.spawn(function()
+			local Sound13 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound13.Name = "CEE0BB67-4E9E-439E-B78C-892442C5489A"
+			Sound13.Parent = workspace.CurrentCamera
+			Sound13:Play()
+
+			Sound13.Ended:Connect(function(...)
+				Sound13:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Hide And Seek is not active",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Title = "Auto Get Missing Keys",
+	Callback = function(value26)
+		task.spawn(function()
+			for iteration15 = 1, 59 do
+				task.wait(0.1)
+			end
+		end)
+	end
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Title = "Auto Kill Hiders",
+	Callback = function(value27)
+		task.spawn(function()
+			local Sound14 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound14.Name = "C8A4F7B5-09B1-4E9A-A9CA-6D708A1FB9A7"
+			Sound14.Parent = workspace.CurrentCamera
+			Sound14:Play()
+
+			Sound14.Ended:Connect(function(...)
+				Sound14:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "You are not a Hunter.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Title = "Infinite Stamina",
+	Callback = function(value28)
+		RunService.RenderStepped:Connect(function(...) end)
+	end
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Flag = "autoDodgeEnabled",
+	Callback = function(value29) end,
+	Title = "Auto Dodge",
+	Default = false
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Title = "ESP Roles",
+	Callback = function(value30)
+		Players.PlayerAdded:Connect(function(...) end)
+		Players.PlayerRemoving:Connect(function(...) end)
+
+		task.spawn(function()
+			for iteration16 = 1, 25 do
+				task.wait(0.25)
+			end
+		end)
+	end
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Title = "ESP Exit Doors",
+	Callback = function(value31)
+		task.spawn(function()
+			for iteration17 = 1, 9 do
+				task.wait(0.75)
+			end
+		end)
+	end
+})
+
+MultiSection["Hide & Seek"]:Toggle({
+	Title = "ESP Keys",
+	Callback = function(value32)
+		task.spawn(function()
+			for iteration18 = 1, 5 do
+				task.wait(1.5)
+			end
+		end)
+	end
+})
+
+MultiSection["Tug Of War"]:Toggle({
+	Title = "Auto Pull",
+	Callback = function(value33)
+		task.spawn(function()
+			for iteration19 = 1, 13 do
+				task.wait(0.5)
+			end
+		end)
+	end
+})
+
+MultiSection["Tug Of War"]:Toggle({
+	Title = "Anti Miss",
+	Callback = function(value34) end
+})
+
+MultiSection["Jump Rope"]:Button({
+	Title = "Rope TP To Start",
+	Callback = function(value35)
+		task.spawn(function()
+			local Sound15 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound15.Name = "C2C9C736-9147-4B65-920B-9A19E2F08FCA"
+			Sound15.Parent = workspace.CurrentCamera
+			Sound15:Play()
+
+			Sound15.Ended:Connect(function(...)
+				Sound15:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Jump Rope is not running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Jump Rope"]:Button({
+	Title = "Rope TP To End",
+	Callback = function(value36)
+		task.spawn(function()
+			local Sound16 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound16.Name = "1A26F808-9973-4A5D-8874-E55C87822B4D"
+			Sound16.Parent = workspace.CurrentCamera
+			Sound16:Play()
+
+			Sound16.Ended:Connect(function(...)
+				Sound16:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Jump Rope is not running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Jump Rope"]:Button({
+	Title = "Delete Rope",
+	Callback = function(value37)
+		task.spawn(function()
+			local Sound17 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound17.Name = "81CD2104-1210-4467-B21E-611FEFB80D40"
+			Sound17.Parent = workspace.CurrentCamera
+			Sound17:Play()
+
+			Sound17.Ended:Connect(function(...)
+				Sound17:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Jump Rope is not running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+local Part2
+
+MultiSection["Jump Rope"]:Toggle({
+	Title = "Anti Fall",
+	Callback = function(value38)
+		Part2 = Instance.new("Part")
+
+		HttpService:GenerateGUID(false)
+		Part2.Name = "00F76B46-8395-4E38-A44D-B1002B1346DE"
+		Part2.Size = Vector3.new(200, 2, 50)
+		Part2.Position = Vector3.new(675, 192, 921)
+		Part2.Anchored = true
+		Part2.Transparency = 0.6
+		Part2.Color = Color3.new(0, 1, 0)
+		Part2.Material = Enum.Material.ForceField
+		Part2.Parent = workspace
+	end
+})
+
+MultiSection["Glass Bridge"]:Toggle({
+	Title = "Glass Bridge ESP",
+	Callback = function(value39)
+		task.spawn(function()
+			for iteration20 = 1, 25 do
+				task.wait(0.25)
+			end
+		end)
+	end
+})
+
+MultiSection["Glass Bridge"]:Toggle({
+	Flag = "GlassBridgeAntiFall",
+	Callback = function(value40)
+		local raycastParams = RaycastParams.new()
+		raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+		raycastParams.RespectCanCollide = true
+
+		RunService.Heartbeat:Connect(function(...) end)
+	end,
+	Title = "Anti Fall",
+	Default = false
+})
+
+MultiSection["Glass Bridge"]:Button({
+	Title = "TP To Start",
+	Callback = function(value41)
+		task.spawn(function()
+			local Sound18 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound18.Name = "39171319-B835-4142-A990-58AB418A3934"
+			Sound18.Parent = workspace.CurrentCamera
+			Sound18:Play()
+
+			Sound18.Ended:Connect(function(...)
+				Sound18:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Glass Bridge is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection["Glass Bridge"]:Button({
+	Title = "TP To End",
+	Callback = function(value42)
+		task.spawn(function()
+			local Sound19 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound19.Name = "A401D310-79D4-4C40-A38C-93BCABC938B1"
+			Sound19.Parent = workspace.CurrentCamera
+			Sound19:Play()
+
+			Sound19.Ended:Connect(function(...)
+				Sound19:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Glass Bridge is not currently running.",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+MultiSection.Mingle:Toggle({
+	Title = "Noclip Doors",
+	Callback = function(value43)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+	end
+})
+
+MultiSection.Mingle:Toggle({
+	Title = "Auto Close Door",
+	Callback = function(value44)
+		RunService.Heartbeat:Connect(function(...) end)
+	end
+})
+
+MultiSection.Mingle:Toggle({
+	Title = "Grab Teleport",
+	Callback = function(value45)
+		Players.LocalPlayer.Character.Humanoid.Animator.AnimationPlayed:Connect(function(...) end)
+	end
+})
+
+Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+
+MultiSection.Mingle:Toggle({
+	Title = "Anti Slow",
+	Callback = function(value46)
+		RunService.Heartbeat:Connect(function(...) end)
+	end
+})
+
+MultiSection["Sky & Squid Game"]:Toggle({
+	Title = "Sky Squid Game Anti Fall",
+	Callback = function(value47)
+		task.spawn(function()
+			for iteration21 = 1, 7 do
+				task.wait(1)
+			end
+		end)
+	end
+})
+
+MultiSection["Sky & Squid Game"]:Toggle({
+	Title = "Anti Freeze While Fight",
+	Callback = function(value48)
+		local connection8 = RunService.Heartbeat:Connect(function(...) end)
+		antiFreezeFightConn = connection8
+	end
+})
+
+MultiSection["Sky & Squid Game"]:Toggle({
+	Title = "Throw Pole AIM",
+	Callback = function(value49)
+		Players.LocalPlayer.Character.Humanoid.Animator.AnimationPlayed:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+	end
+})
+
+MultiSection["Sky & Squid Game"]:Toggle({
+	Title = "Kill Aura",
+	Callback = function(value50)
+		task.spawn(function()
+			for iteration22 = 1, 7 do
+				task.wait(1)
+			end
+		end)
+	end
+})
+
+local Tab2 = Window:Tab({
+	Title = "Rebel",
+	Icon = "target"
+})
+
+Tab2:Toggle({
+	Locked = true,
+	Callback = function(value51)
+		task.spawn(function()
+			for iteration23 = 1, 41 do
+				task.wait(0.15)
+			end
+			-- [scheduler stopped: loops of the script go on]
+			-- [4 more objects left out: one line of the script makes them in masses, or they never got into the game]
+		end)
+	end,
+	Title = "Auto Shoot",
+	Default = false
+})
+
+Tab2:Toggle({
+	Callback = function(value52)
+		ReplicatedStorage:WaitForChild("Modules")
+	end,
+	Default = false,
+	Title = "Silent Aim"
+})
+
+task.spawn(function()
+	loadstring(game:HttpGet("https://pastefy.app/gwjwcM4m/raw"))()
+	print("x")
+end)
+
+task.spawn(function()
+	loadstring("print('x')")
+	loadstring(game:HttpGet("https://pastefy.app/FmwU3rIJ/raw"))()
+
+	print("x")
+end)
+
+Tab2:Toggle({
+	Callback = function(value53) end,
+	Default = false,
+	Title = "No Recoil & Spread"
+})
+
+Tab2:Toggle({
+	Callback = function(value54) end,
+	Default = false,
+	Title = "Rapid Fire"
+})
+
+Tab2:Toggle({
+	Callback = function(value55)
+		RunService.RenderStepped:Connect(function(...) end)
+	end,
+	Default = false,
+	Title = "Infinite Ammo"
+})
+
+local Tab3 = Window:Tab({
+	Title = "Infection",
+	Icon = "biohazard"
+})
+
+Tab3:Toggle({
+	Callback = function(value56)
+		task.spawn(function()
+			for iteration24 = 1, 16 do
+				task.wait(0.4)
+			end
+		end)
+	end,
+	Default = false,
+	Title = "SharpShooter Gun ESP"
+})
+
+Tab3:Button({
+	Title = "TP Random SS Gun",
+	Callback = function(value57)
+		task.spawn(function()
+			local Sound20 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound20.Name = "A7CCA044-0C0F-42DE-99D7-57556B2B8EDC"
+			Sound20.Parent = workspace.CurrentCamera
+			Sound20:Play()
+
+			Sound20.Ended:Connect(function(...)
+				Sound20:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "No SS Gun found",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+Tab3:Toggle({
+	Callback = function(value58) end,
+	Default = false,
+	Title = "Silent Aim"
+})
+
+local Tab4 = Window:Tab({
+	Title = "Guard Mode",
+	Icon = "shield"
+})
+
+Tab4:Toggle({
+	Patched = true,
+	Title = "Auto Shoot",
+	Locked = true,
+	Callback = function(value59)
+		hookfunction(firesignal, function(...) end)
+		task.spawn(function()
+			for iteration25 = 1, 7 do
+				task.wait(1)
+			end
+		end)
+	end,
+	Default = false
+})
+
+Tab4:Toggle({
+	Callback = function(value60) end,
+	Default = false,
+	Title = "Silent Aim"
+})
+
+Tab4:Toggle({
+	Title = "Infinite Ammo",
+	Callback = function(value61)
+		RunService.RenderStepped:Connect(function(...) end)
+	end
+})
+
+local Tab5 = Window:Tab({
+	Title = "Combat",
+	Icon = "swords"
+})
+
+Tab5:Toggle({
+	Flag = "KillAuraCpMode",
+	Callback = function(value62)
+		task.spawn(function()
+			local Sound21 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound21.Name = "2175FB1F-8BCF-419C-8AD8-41BA1265DA07"
+			Sound21.Parent = workspace.CurrentCamera
+			Sound21:Play()
+
+			Sound21.Ended:Connect(function(...)
+				Sound21:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "you have to be in combat practice server for this feature",
+			Title = "UwU Hub"
+		})
+	end,
+	Title = "Kill Aura (CP MODE)",
+	Default = false
+})
+
+Tab5:Keybind({
+	Value = "L",
+	Callback = function(value63)
+		Players.LocalPlayer.Character.Humanoid.UseJumpPower = false
+		Players.LocalPlayer.Character.Humanoid.AutoRotate = false
+		Players.LocalPlayer.Character.Humanoid.PlatformStand = true
+
+		local BodyVelocity = Instance.new("BodyVelocity")
+
+		HttpService:GenerateGUID(false)
+		BodyVelocity.Name = "60E4F25F-DD09-41E1-B06C-2FCE7BCE4C65"
+		BodyVelocity.MaxForce = Vector3.new(40000, 40000, 40000)
+		BodyVelocity.Velocity = Vector3.new(0, 0, 0)
+		BodyVelocity.Parent = Players.LocalPlayer.Character.HumanoidRootPart
+
+		local Animation = Instance.new("Animation")
+		Animation.AnimationId = "rbxassetid://112693580156198"
+
+		local animationTrack = Players.LocalPlayer.Character.Humanoid.Animator:LoadAnimation(Animation)
+		animationTrack.Priority = Enum.AnimationPriority.Core
+		animationTrack.Looped = true
+		animationTrack:Play(0.15)
+		animationTrack.Looped = true
+
+		Players.LocalPlayer.Character.Humanoid.Animator.AnimationPlayed:Connect(function(...) end)
+
+		RunService.Heartbeat:Connect(function(...)
+			BodyVelocity.Velocity = Vector3.new(0, 0, 0)
+		end)
+	end,
+	Title = "Fly Keybind",
+	Default = "L"
+})
+
+Tab5:Toggle({
+	Title = "Fly",
+	Callback = function(value64) end
+})
+
+Tab5:Toggle({
+	Title = "Anti Slow",
+	Callback = function(value65)
+		RunService.Heartbeat:Connect(function(...)
+			shared.WalkSpeedChangeTick = nil
+			require(Players.LocalPlayer.PlayerScripts.PlayerModule)
+		end)
+	end
+})
+
+Tab5:Toggle({
+	Title = "CamLock (Auto Games)",
+	Callback = function(value66)
+		_G.CamLockEnabled = value66
+		_G.CamLockSearchThread = true
+
+		task.spawn(function()
+			for iteration26 = 1, 31 do
+				task.wait(0.2)
+			end
+		end)
+
+		_G.CamLockBound = true
+		RunService:BindToRenderStep("UwUCamLock", 201, function(...) end)
+	end
+})
+
+local Tab6 = Window:Tab({
+	Title = "Tools",
+	Icon = "wrench"
+})
+
+Tab6:Toggle({
+	Title = "Player ESP",
+	Callback = function(value67)
+		RunService.RenderStepped:Connect(function(...) end)
+	end
+})
+
+Tab6:Toggle({
+	Callback = function(value68)
+		task.spawn(function()
+			for iteration27 = 1, 16 do
+				task.wait(0.4)
+			end
+		end)
+	end,
+	Default = false,
+	Title = "Cryptid ESP"
+})
+
+Tab6:Toggle({
+	Callback = function(value69)
+		task.spawn(function()
+			for iteration28 = 1, 59 do
+				task.wait(0.1)
+			end
+		end)
+	end,
+	Default = false,
+	Title = "Auto Interact Cryptids"
+})
+
+Tab6:Toggle({
+	Title = "ESP Powers",
+	Callback = function(value70)
+		Players.PlayerAdded:Connect(function(...) end)
+		Players.PlayerRemoving:Connect(function(...) end)
+	end
+})
+
+Tab6:Toggle({
+	Title = "Auto QTE Event (All Games)",
+	Callback = function(value71)
+		task.spawn(function()
+			ReplicatedStorage:WaitForChild("Modules", 5)
+			task.wait()
+			ReplicatedStorage:WaitForChild("Modules", 5)
+		end)
+	end
+})
+
+local Dropdown = Tab6:Dropdown({
+	Values = {
+		"Legit",
+		"Rage"
+	},
+	Flag = "allGamesQTEType",
+	Value = "Legit",
+	Default = "Legit",
+	Callback = function(value72) end,
+	Title = "QTE Type"
+})
+Dropdown.DropdownFrame.UIElements.Holder.Visible = false
+
+Tab6:Toggle({
+	Title = "Bandage Helper",
+	Callback = function(value73)
+		_G.BandageHelperActive = true
+		_G.BandageConns = {}
+		Players.LocalPlayer.Character.Humanoid.Animator.AnimationPlayed:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+	end
+})
+
+Tab6:Toggle({
+	Title = "Infinite Jump",
+	Callback = function(value74)
+		UserInputService.JumpRequest:Connect(function(...) end)
+	end
+})
+
+local raycastParams2 = RaycastParams.new()
+raycastParams2.FilterType = Enum.RaycastFilterType.Exclude
+raycastParams2.RespectCanCollide = true
+
+Tab6:Toggle({
+	Flag = "WallTouchNoclip",
+	Callback = function(value75)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+	end,
+	Title = "Noclip",
+	Default = false
+})
+
+Tab6:Toggle({
+	Title = "Fps Booster & Anti Lag",
+	Callback = function(value76)
+		workspace.Terrain.WaterWaveSize = 0
+		workspace.Terrain.WaterWaveSpeed = 0
+		workspace.Terrain.WaterReflectance = 0
+		workspace.Terrain.WaterTransparency = 0
+
+		Lighting.GlobalShadows = false
+		Lighting.FogEnd = 9E+09
+		Lighting.Brightness = 1
+
+		settings2.Rendering.QualityLevel = "Level01"
+		workspace.Baseplate.Material = Enum.Material.Plastic
+		workspace.Baseplate.Reflectance = 0
+		workspace.Baseplate.Texture.Transparency = 1
+		workspace.SpawnLocation.Material = Enum.Material.Plastic
+		workspace.SpawnLocation.Reflectance = 0
+		workspace.SpawnLocation.Decal.Transparency = 1
+
+		Players.LocalPlayer.Character.HumanoidRootPart.Material = Enum.Material.Plastic
+		Players.LocalPlayer.Character.HumanoidRootPart.Reflectance = 0
+		Part2.Material = Enum.Material.Plastic
+		Part2.Reflectance = 0
+	end
+})
+
+Tab6:Toggle({
+	Title = "Anti-AFK",
+	Callback = function(value77)
+		local connection9 = Players.LocalPlayer.Idled:Connect(function(...) end)
+		getgenv().antiAfkConnection = connection9
+	end
+})
+
+local Tab7 = Window:Tab({
+	Title = "Utilities",
+	Icon = "settings-2"
+})
+
+Players.PlayerAdded:Connect(function(...) end)
+Players.PlayerRemoving:Connect(function(...) end)
+
+local Dropdown2 = Tab7:Dropdown({
+	Title = "Choose A Target",
+	AllowNone = true,
+	Multi = false,
+	Callback = function(value78) end,
+	Values = {}
+})
+
+Tab7:Toggle({
+	Callback = function(value79) end,
+	Default = false,
+	Title = "ESP Target"
+})
+
+Tab7:Button({
+	Title = "TP Target",
+	Callback = function(value80)
+		task.spawn(function()
+			local Sound22 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound22.Name = "E2A0D491-0DFE-4F6A-BD21-98A616D5B18B"
+			Sound22.Parent = workspace.CurrentCamera
+			Sound22:Play()
+
+			Sound22.Ended:Connect(function(...)
+				Sound22:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "select a player first",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+Dropdown2.DropdownMenu.Open = function(...) end
+Dropdown2.Open = function(...) end
+
+Tab7:Toggle({
+	Title = "Auto Steal Bandages",
+	Callback = function(value81)
+		task.spawn(function()
+			for iteration29 = 1, 13 do
+				task.wait(0.5)
+			end
+		end)
+	end
+})
+
+Tab7:Toggle({
+	Title = "Anti Push/Ragdoll",
+	Callback = function(value82)
+		Players.LocalPlayer.Character.ChildAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+	end
+})
+
+Tab7:Toggle({
+	Title = "Instant Interact",
+	Callback = function(value83)
+		ProximityPromptService.PromptButtonHoldBegan:Connect(function(...) end)
+	end
+})
+
+local Dropdown3 = Tab7:Dropdown({
+	Title = "TP To Player",
+	AllowNone = true,
+	Multi = false,
+	Callback = function(value84) end,
+	Values = {}
+})
+
+Tab7:Button({
+	Title = "TP Selected Player",
+	Callback = function(value85)
+		task.spawn(function()
+			local Sound23 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound23.Name = "99A4774D-0F4D-41E4-B541-7ED68CA05ECB"
+			Sound23.Parent = workspace.CurrentCamera
+			Sound23:Play()
+
+			Sound23.Ended:Connect(function(...)
+				Sound23:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "select a player first",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+Dropdown3.DropdownMenu.Open = function(...) end
+Dropdown3.Open = function(...) end
+
+Tab7:Button({
+	Title = "Teleport 100 Stud Up",
+	Callback = function(value86)
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1.5687519, 104.00756, 0.050904386, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+		Players.LocalPlayer.Character:PivotTo(CFrame.new(-1.5687519, 104.00756, 0.050904386, 1, 0, 0, 0, 1, 0, 0, 0, 1))
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.Humanoid:ChangeState(Enum.HumanoidStateType.Running)
+
+		task.spawn(function()
+			local Sound24 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound24.Name = "B5696ADD-0159-4E28-B94D-65B0771014B7"
+			Sound24.Parent = workspace.CurrentCamera
+			Sound24:Play()
+
+			Sound24.Ended:Connect(function(...)
+				Sound24:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Teleported 100 studs up",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+Tab7:Button({
+	Title = "Teleport 50 Stud Down",
+	Callback = function(value87)
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1.5687519, 54.00756, 0.050904386, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+		Players.LocalPlayer.Character:PivotTo(CFrame.new(-1.5687519, 54.00756, 0.050904386, 1, 0, 0, 0, 1, 0, 0, 0, 1))
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+		Players.LocalPlayer.Character.Humanoid:ChangeState(Enum.HumanoidStateType.Running)
+
+		task.spawn(function()
+			local Sound25 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound25.Name = "15C3BB62-52E2-4E25-B397-E1305AD48937"
+			Sound25.Parent = workspace.CurrentCamera
+			Sound25:Play()
+
+			Sound25.Ended:Connect(function(...)
+				Sound25:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Teleported 50 studs down",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+local Tab8 = Window:Tab({
+	Title = "Visual",
+	Icon = "eye"
+})
+
+local SidePanel = Tab8:SidePanel({
+	OnDestroy = function(v1) end,
+	OnClose = function(v2) end,
+	Title = "Uniforms & Gamepasses",
+	Width = 340
+})
+
+Tab8:Toggle({
+	Flag = "UniformsGamepassesPanel",
+	Callback = function(value88)
+		SidePanel:Open()
+	end,
+	Title = "Uniforms & Gamepasses",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "VisualVIP",
+	Callback = function(value89) end,
+	Title = "Free VIP",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "VisualLighter",
+	Callback = function(value90) end,
+	Title = "Free Lighter",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "Visual2X",
+	Callback = function(value91) end,
+	Title = "2X Count",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "VisualGuard",
+	Callback = function(value92) end,
+	Title = "Guard Perm",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "VisualGlass",
+	Callback = function(value93) end,
+	Title = "Glass Vision",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "VisualPSPlus",
+	Callback = function(value94) end,
+	Title = "PS Plus",
+	Default = false
+})
+
+SidePanel:Toggle({
+	Flag = "VisualEmotes",
+	Callback = function(value95) end,
+	Title = "Emote Pages",
+	Default = false
+})
+
+local Toggle = SidePanel:Toggle({
+	Flag = "VisualUniform",
+	Callback = function(value96) end,
+	Title = "Set Uniform Skin",
+	Default = false
+})
+
+local Colorpicker = SidePanel:Colorpicker({
+	Flag = "UniformSkinColor",
+	Callback = function(value97) end,
+	Title = "Uniform Skin Color",
+	Default = Color3.new(1, 1, 1)
+})
+
+SidePanel:Button({
+	Title = "Reset Uniform",
+	Callback = function(value98)
+		Toggle:Set(false)
+		Colorpicker:Set(Color3.new(1, 1, 1))
+	end
+})
+
+getgenv()._UwUClientEmoteRouterV2 = {}
+HttpService:GenerateGUID(false)
+
+Window:OnDestroy(function(v3)
+	getgenv()._UwUHideAndSeekStairsButtons = nil
+	getgenv()._UwUHideAndSeekAutoDodge = nil
+	ContextActionService:UnbindAction("32502AF0-DF34-4735-91FD-6D636781FD98")
+end)
+
+Tab8:Toggle({
+	Flag = "ClientEmotesEnabled",
+	Callback = function(value99) end,
+	Title = "Unlock All Emotes",
+	Default = false
+})
+
+HttpService:GenerateGUID(false)
+
+Tab8:Toggle({
+	Flag = "FovScretcher120",
+	Callback = function(value100)
+		RunService:UnbindFromRenderStep("98E9498D-BB26-4404-8E9D-1212FB6799F7")
+		workspace.CurrentCamera.FieldOfView = 120
+		workspace.CurrentCamera:GetPropertyChangedSignal("FieldOfView"):Connect(function(...) end)
+		RunService:BindToRenderStep("98E9498D-BB26-4404-8E9D-1212FB6799F7", 1200, function(...) end)
+	end,
+	Title = "Fov Scretcher (120)",
+	Default = false
+})
+
+HttpService:GenerateGUID(false)
+
+Tab8:Toggle({
+	Callback = function(value101)
+		task.spawn(function()
+			local Sound26 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound26.Name = "40B2CB21-C503-4342-8640-6AD61398F042"
+			Sound26.Parent = workspace.CurrentCamera
+			Sound26:Play()
+
+			Sound26.Ended:Connect(function(...)
+				Sound26:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Phantom Step Activated PC Keybind Q",
+			Title = "UwU Hub"
+		})
+
+		ContextActionService:BindActionAtPriority("D53650CA-D765-4103-8494-BAC7368C2618", function(...) end, false, 3100, Enum.KeyCode.Q)
+	end,
+	Default = false,
+	Title = "Free Phantom Step"
+})
+
+Tab8:Toggle({
+	Flag = "parkourAssistEnabled",
+	Callback = function(value102)
+		getgenv()._UwUParkourAssistCleaner = function(...) end
+		Players.LocalPlayer:SetAttribute("_EquippedPower", "PARKOUR ARTIST")
+		Players.LocalPlayer:SetAttribute("__OwnsParkourArtist", true)
+		Players.LocalPlayer:SetAttribute("HasParkourArtist", true)
+		Players.LocalPlayer:SetAttribute("UnlockedParkourArtist", true)
+
+		local ParkourArtist = Instance.new("Folder")
+
+		HttpService:GenerateGUID(false)
+		ParkourArtist.Name = "ParkourArtist"
+		ParkourArtist:SetAttribute("UwUParkourGuid", "47645658-E36B-451C-AC12-59C9761CE57A")
+		ParkourArtist.Parent = Players.LocalPlayer.Character
+
+		RunService.Heartbeat:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		Players.LocalPlayer.CharacterRemoving:Connect(function(...) end)
+
+		task.spawn(function()
+			local Sound27 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound27.Name = "DBF8866F-503B-4454-ABEE-D7A419CC7FAC"
+			Sound27.Parent = workspace.CurrentCamera
+			Sound27:Play()
+
+			Sound27.Ended:Connect(function(...)
+				Sound27:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Parkour Assist enabled",
+			Title = "UwU Hub"
+		})
+	end,
+	Title = "Parkour Assist",
+	Default = false
+})
+
+Tab8:Toggle({
+	Callback = function(value103)
+		local IntValue = Instance.new("IntValue")
+
+		HttpService:GenerateGUID(false)
+		IntValue.Name = "49AEE43E-14DD-4974-A831-470963BA70D1"
+		IntValue.Value = 10
+		IntValue:SetAttribute("MaxDodges", 10)
+
+		local Animation2 = Instance.new("Animation")
+		Animation2.AnimationId = "rbxassetid://117886505329162"
+
+		local animationTrack2 = Players.LocalPlayer.Character.Humanoid.Animator:LoadAnimation(Animation2)
+		animationTrack2.Priority = Enum.AnimationPriority.Action4
+
+		local Animation3 = Instance.new("Animation")
+		Animation3.AnimationId = "rbxassetid://72808867502440"
+
+		local animationTrack3 = Players.LocalPlayer.Character.Humanoid.Animator:LoadAnimation(Animation3)
+		animationTrack3.Priority = Enum.AnimationPriority.Action4
+
+		local Animation4 = Instance.new("Animation")
+		Animation4.AnimationId = "rbxassetid://94169703055500"
+
+		local animationTrack4 = Players.LocalPlayer.Character.Humanoid.Animator:LoadAnimation(Animation4)
+		animationTrack4.Priority = Enum.AnimationPriority.Action4
+
+		local Animation5 = Instance.new("Animation")
+		Animation5.AnimationId = "rbxassetid://94537387793682"
+
+		local animationTrack5 = Players.LocalPlayer.Character.Humanoid.Animator:LoadAnimation(Animation5)
+		animationTrack5.Priority = Enum.AnimationPriority.Action4
+
+		local Animation6 = Instance.new("Animation")
+		Animation6.AnimationId = "rbxassetid://82454268128485"
+
+		local animationTrack6 = Players.LocalPlayer.Character.Humanoid.Animator:LoadAnimation(Animation6)
+		animationTrack6.Priority = Enum.AnimationPriority.Action4
+
+		local UltraInstinct = Instance.new("Tool")
+		UltraInstinct.Name = "Ultra Instinct"
+		UltraInstinct.RequiresHandle = false
+		UltraInstinct.CanBeDropped = false
+		UltraInstinct.ToolTip = "Ultra Instinct"
+		UltraInstinct.Equipped:Connect(function(...) end)
+		UltraInstinct.Activated:Connect(function(...) end)
+		UltraInstinct.Parent = Players.LocalPlayer.Backpack
+
+		task.spawn(function() end)
+		IntValue.Value = 10
+
+		task.spawn(function()
+			for iteration30 = 1, 13 do
+				task.wait(0.5)
+			end
+		end)
+
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		getgenv()._UI_CLEANUP = function(...) end
+	end,
+	Default = false,
+	Title = "Visual Ultra Instinct"
+})
+
+Tab8:Toggle({
+	Callback = function(value104)
+		UserInputService.InputBegan:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+
+		local Awakening = Instance.new("Tool")
+		Awakening.Name = "Awakening"
+		Awakening.RequiresHandle = false
+		Awakening.CanBeDropped = false
+		Awakening.Equipped:Connect(function(...) end)
+		Awakening.Activated:Connect(function(...) end)
+		Awakening.Parent = Players.LocalPlayer.Backpack
+
+		task.spawn(function() end)
+		getgenv()._LightningGodCleaner = function(...) end
+	end,
+	Default = false,
+	Title = "Lightning God Awakening"
+})
+
+local PowerOverwrite
+
+Tab8:Toggle({
+	Callback = function(value105)
+		RunService.Heartbeat:Connect(function(...)
+			Players.LocalPlayer:SetAttribute("_EquippedPower", "QUICKSILVER")
+		end)
+
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		Players.LocalPlayer:SetAttribute("_EquippedPower", "QUICKSILVER")
+
+		PowerOverwrite = Instance.new("StringValue")
+		PowerOverwrite.Name = "PowerOverwrite"
+		PowerOverwrite.Parent = Players.LocalPlayer.Character
+		PowerOverwrite.Value = "QUICKSILVER"
+
+		local IsWallyWest = Instance.new("Folder")
+		IsWallyWest.Name = "IsWallyWest"
+		IsWallyWest.Parent = Players.LocalPlayer.Character
+
+		getgenv()._NativeQuicksilverCleaner = function(...) end
+	end,
+	Default = false,
+	Title = "Visual QuickSilver"
+})
+
+Tab8:Toggle({
+	Callback = function(value106)
+		UserInputService.InputBegan:Connect(function(...) end)
+		Players.LocalPlayer.CharacterAdded:Connect(function(...) end)
+		RunService.Heartbeat:Connect(function(...) end)
+		PowerOverwrite.Value = "REALITY JUMPER"
+		Players.LocalPlayer:SetAttribute("_EquippedPower", "REALITY JUMPER")
+
+		local RealityJumper = Instance.new("Tool") -- looks like Tool2
+		RealityJumper.Name = "Reality Jumper"
+		RealityJumper:SetAttribute("PowerTool", "REALITY JUMPER")
+		RealityJumper:SetAttribute("Require", "RealityJump")
+		RealityJumper.Equipped:Connect(function(...) end)
+		RealityJumper.Activated:Connect(function(...) end)
+		RealityJumper.Parent = Players.LocalPlayer.Backpack
+
+		task.spawn(function() end)
+		getgenv()._RealityJumperCleaner = function(...) end
+	end,
+	Default = false,
+	Title = "Visual Reality Jumper"
+})
+
+local Tab9 = Window:Tab({
+	Title = "Settings",
+	Icon = "sliders"
+})
+
+local value107
+
+Tab9:Keybind({
+	Title = "GUI Keybind",
+	Value = "G",
+	Flag = "guiKeybind",
+	Callback = function(value108)
+		value107 = value108
+		Window:SetToggleKey(value107)
+	end,
+	Default = "G"
+})
+
+Tab9:Button({
+	Title = "Save Config",
+	Callback = function(value109)
+		Library:GetCurrentTheme()
+		isfolder("UwuHub")
+		makefolder("UwuHub")
+
+		HttpService:JSONEncode({
+			killHidersEnabled = false,
+			cpKillAuraEnabled = false,
+			autoDodgeEnabled = false,
+			__CurrentTheme = "Dark",
+			parkourAssistEnabled = true,
+			hideAndSeekStairsButtonsEnabled = false,
+			customPhantomEnabled = true,
+			glassAntiFallTeleporting = false,
+			wallNoclipEnabled = true,
+			allGamesQTEType = "Legit"
+		})
+
+		writefile("UwuHub/config.json", "{\"killHidersEnabled\":false,\"cpKillAuraEnabled\":false,\"autoDodgeEnabled\":false,\"__CurrentTheme\":\"Dark\",\"parkourAssistEnabled\":true,\"hideAndSeekStairsButtonsEnabled\":false,\"customPhantomEnabled\":true,\"glassAntiFallTeleporting\":false,\"wallNoclipEnabled\":true,\"allGamesQTEType\":\"Legit\"}")
+
+		task.spawn(function()
+			local Sound28 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound28.Name = "0F40823C-1A26-420F-A887-4E22420E4038"
+			Sound28.Parent = workspace.CurrentCamera
+			Sound28:Play()
+
+			Sound28.Ended:Connect(function(...)
+				Sound28:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Configuration saved successfully!",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+Tab9:Button({
+	Title = "Load Config",
+	Callback = function(value110)
+		readfile("UwuHub/config.json")
+		HttpService:JSONDecode("{\"killHidersEnabled\":false,\"cpKillAuraEnabled\":false,\"autoDodgeEnabled\":false,\"__CurrentTheme\":\"Dark\",\"parkourAssistEnabled\":true,\"hideAndSeekStairsButtonsEnabled\":false,\"customPhantomEnabled\":true,\"glassAntiFallTeleporting\":false,\"wallNoclipEnabled\":true,\"allGamesQTEType\":\"Legit\"}")
+		Library:SetTheme("Dark")
+		Window:SetToggleKey(value107.Name)
+
+		task.spawn(function()
+			local Sound29 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound29.Name = "D8D1C76A-1686-4853-B44D-1014059F813B"
+			Sound29.Parent = workspace.CurrentCamera
+			Sound29:Play()
+
+			Sound29.Ended:Connect(function(...)
+				Sound29:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Configuration loaded successfully!",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+Tab9:Toggle({
+	Callback = function(value111)
+		isfolder("UwuHub")
+		writefile("UwuHub/autoload.txt", "true")
+
+		task.spawn(function()
+			local Sound30 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound30.Name = "95AFF7AA-59DF-4436-89F6-5670C40ABE67"
+			Sound30.Parent = workspace.CurrentCamera
+			Sound30:Play()
+
+			Sound30.Ended:Connect(function(...)
+				Sound30:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = `Auto load set to {value111}`,
+			Title = "UwU Hub"
+		})
+	end,
+	Default = false,
+	Title = "Set Auto Load"
+})
+
+local Dropdown4 = Tab9:Dropdown({
+	Title = "Select Theme",
+	Value = "Onyx Gold",
+	Default = "Onyx Gold",
+	Callback = function(value112) end,
+	Values = {
+		"UwU Purple",
+		"White-Black",
+		"Dark",
+		"Cyberpunk",
+		"Dracula",
+		"Tokyo Night",
+		"Vaporwave",
+		"Onyx Gold",
+		"Blood Moon",
+		"Rose",
+		"Plant",
+		"Red",
+		"Indigo",
+		"Sky",
+		"Violet",
+		"Amber",
+		"Emerald",
+		"Midnight",
+		"Crimson",
+		"Light"
+	}
+})
+
+Tab9:Button({
+	Title = "Set Current Theme as Default",
+	Callback = function(value113)
+		Library:GetCurrentTheme()
+		isfolder("UwuHub")
+		writefile("UwuHub/default_theme.txt", "Dark")
+
+		task.spawn(function()
+			local Sound31 = Instance.new("Sound") -- looks like Sound32
+
+			HttpService:GenerateGUID(false)
+			Sound31.Name = "2533327D-FC69-4D07-816B-67E412562713"
+			Sound31.Parent = workspace.CurrentCamera
+			Sound31:Play()
+
+			Sound31.Ended:Connect(function(...)
+				Sound31:Destroy()
+			end)
+
+			task.delay(6, function() end)
+		end)
+
+		Library:Notify({
+			Duration = 4,
+			Content = "Default theme set to: Dark",
+			Title = "UwU Hub"
+		})
+	end
+})
+
+readfile("UwuHub/default_theme.txt")
+Library:SetTheme("Dark")
+Dropdown4:Select("Dark")
+readfile("UwuHub/autoload.txt")
+readfile("UwuHub/config.json")
+HttpService:JSONDecode("{\"killHidersEnabled\":false,\"cpKillAuraEnabled\":false,\"autoDodgeEnabled\":false,\"__CurrentTheme\":\"Dark\",\"parkourAssistEnabled\":true,\"hideAndSeekStairsButtonsEnabled\":false,\"customPhantomEnabled\":true,\"glassAntiFallTeleporting\":false,\"wallNoclipEnabled\":true,\"allGamesQTEType\":\"Legit\"}")
+Library:SetTheme("Dark")
+Dropdown4:Select("Dark")
+Window:SetToggleKey(value107.Name)
+
+task.spawn(function()
+	local Sound32 = Instance.new("Sound")
+
+	HttpService:GenerateGUID(false)
+	Sound32.Name = "5DEA164C-5434-4E32-8096-847BD2B6190F"
+	Sound32.SoundId = "rbxasset://88707c66d0a9bd829c57c7cd01264f19/notify-xdps.mp3"
+	Sound32.Volume = 4
+	Sound32.RollOffMode = Enum.RollOffMode.Linear
+	Sound32.Parent = workspace.CurrentCamera
+	Sound32:Play()
+
+	Sound32.Ended:Connect(function(...)
+		Sound32:Destroy()
+	end)
+
+	task.delay(6, function() end)
+end)
+
+Library:Notify({
+	Duration = 4,
+	Content = "Configuration loaded successfully!",
+	Title = "UwU Hub"
+})
+
+for iteration31 = 1, 195 do
+	task.wait()
+end
+
+GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/
+GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/GJoJtJDMJKJreadi16kSJJKQKCLKBKyKbKFxcJuJpxecxuxIxfxXxaxDxtypethread	coroutinestatus	suspendedfSxInhnQxlxsxnxTxjxgKoxtxCJBxcnYnGngxbxyxFnLxrx_xqxVJFJJngcinfotablecreateinsertclearvLJcountrzYxfnXnansnznOnNnTnCnjnontnzJIJWxKxRxMxtaskwaitpcallsHxCxfunctionIbufferxKWJz!!!!!yJlKjJbJeJZxmxdxNextIntegerunpackstringcharnOxQnjzxPJBngnConnecttypeofRBXScriptConnection	ConnectedSCONN3.%*.%*format
+DisconnectZ .%..find%[.-%] ?gsubreverse^([^%.]+)%.*matchmGxPKnmnAnxnbnHnvJwJRJqJsJnJUJHJEJynZnqnSnVx_JLrn_nTJcopyhJFbxorxJen%Dtonumber^rbxassetid://textures
+MenuIsOpenGetProductInfoAssetTypeIdName	IsForSaleIsPublicDomain	IsLimitedImageTexture^Images/CreatorCreatorTargetIdHasVerifiedBadgeCreatorTypeGroupPreloadAsyncrbxassetid://10670510697game
+GuiService
+GetServiceMarketplaceServiceContentProviderCoreGuiRkJLnlnMnPlayersDebugGetAttributesub1	[DEBUG%*]warnselectprintJAxRnpJDJunUnXYbEnumberuNJdJexQJmJZJAJrshiftrJExS	WalkSpeedmathclampqOJPnHc SignAMainFindFirstChildMenuWaitForChildParent	ClassNamepdn
+SurfaceGuiBillboardGui	HighlightReticleFrontReticleBackLabelNameTagGlareTeamDotInfoCombatHighlight
+TeamHighlightSelectedHighlightGetFullNamewkxJxvnwnpntostringRandomColorDistanceEquipped	LocalAmmoMUxPx��LPH?!!CoL5_<g(,(^)P2hD]p21e;L0S4:r.tW5%p4<j-=FrMa/:p`NG(MB!A:dO-8:gtr*.eWO!J3@a"bL!2++bG`(kO5hG63R'56(Z`-A!:j"G.qO3J%He;h>+';M%)a4b@a,(P5>4=b709/V4jl."Wt$J-82jJn'B6Jm3gmJeiqJJgZ-PJf95hJmj7"!ZM7_+Ts6GJl%%#JpW):JinVnJk:Q2Jm3gMJl[I1!]pMt?%NH9,D(/l0nM$0!eOU-ids7DU]`K*JeWe<Jma0gJd6l>JkCW$JhhpJJe`k<!QbHG$%aFS1kGsa.=r[o!.k:J97g`,7"Tf<!!!#M"DNGgFFjOjOFhD&"9M-thE:nZ_3eAXF(&kqDJ<p/An>LaA7]Xma+?L,I)a"R"G$\"E#d'P"Ef;4X98XtGG'Ng5P+pUUk6jC"9K5>$,HZBCN=>p@ps=t8^T\4VZd!3!>u"DK)Q.A8I3/?@<?R.en&?/+[k9WL5Fm?EsBH1@rc^1!R:gZecN>a(.M6*a4=mT"9jYTD:S^fee3(BI:DXH"9AT-^"*5_JePa/![%W#i$b,H_<?J5Ch7Yl"E\-b?e,COecU(1!"+BB"9E':.+SFS">;\[;Y^?DK:9[."ul`.5A;e%^o,aBZ[rno!RV)%f(+Cp,7l[%ecB1^1`7<6AOd-EBkTkUATD<t"LeMO#^oS$Ajk2s:kBrtecB:a1U]":ecB.].D+3/"OhRY=9JkCJee(_!TsTN/."Jj!!(R^gB7KW!qlcD%Dd@BEaa&g:i^,hAU.^#!@7khFL!XPGWjV(H3?7G!`fF)=9&>F!T!rDCdSBB"D)Ih'@n^@ec62W.m0HTFE7Z&B5VF(BmBlu"Cu=[Q37G?f$]0'#Y,b-D4@'H)1^9A1"IROJf/r69ukfgJHR0D"o8?&*!F'/;\7L\J(?>begL`3!!_=Jf)8d9*Z5N/\77nW"JLD^>m(2C!hf_tecH!X*RnMt$&%p$!c%o=<XYYQ_+]G/E-ZO.!pTo"@<;[h"D)CYJ-5o@!!(UD'a+O;p=Rps'7qY_S.e*;:lYZ-ecMKI.?(=1!kA]i!Ug-kO&/J46)`A#>_4(+K"b=i(bXA[):g.p"?W6?j+7G"_ZWbeI$Om:Jd41:^M28K%0RQ)oO-5N$2H<Q(,.Sr!G;N9K'soeEs9BSAmoRn=k5ii";fQ>:':S^#06oJec?Nh!!_5:"IK`'P6BJZo,$!WZITt-":<[249P[M'r][agX[>%">mm:"i1@ID09_b"uc[+!kSU("9BnR_$!LS"CH`cp]LV9!_ie#Pdbkf!L3d&!HFCU'U%#Io[Y2Pec=#b0/L7?"9IB_Es.TUJeiq=!hBH5GG-,0i/6)@/-HZ.q/q:9`nLUsecAeS#TkX@JcS^O^?O5D!-^!Iej$qM!0)2d"9CmnYh&IoecOQR*us_LJcubi!@J"9dr_#/8flP8VUcFSeh$^f!$>3`^s:Xs![n2XJc^K+"Kd:6<7V(Hec:js!-aI4ecu0X%12iJJcX4$S13%'!-\u@q*/6e!Xo3k"OWqH"i8$6G@>H3"lof(#f-]?Eb0<7@<>pg#f.4,FAm6PDeWa)!Pq3VHC&AH%T4a6UBEgC/F_3n]%.K0eddO4*9lcT@FJ]:!`0"";s'=q8HdTb9%Gi^eema#!Uj=L[`sQX"He9IoR[)d"9^agc.7RhJiF7p!Vlj8JuCd73T&Co'%SsZej"Oe*&Wf7"HC\0Plq8i!\4BT"D.\N*s;TWAeW_uU'*5M!QP<Ubg2$p2?DA9S-0qFBtDjs`RY,aee$SL.(r)="9I0Y(P4n'#/T&G@r>^b2?[i-c\9r/!7i=+">D$2.+Zao_&%8hF_F\YASbsjiIXgV<$Y2h!L!X6=*ugTR>BDr=b?\Q=4ZZfLQU.P,_@'Recoai&uc9)ec\JG+e-c+:HK?C!Y,@@BE[LM6L`P1^X`D@"9QaJ%Ku3f!C[+l8CeN-":;6_e-$;:!P&=6em<P'%8\Z%09FB.&r4:a#mgnF5V=/c.PE1r/hSb-/hSb/+<VdL/hS7h.P*,',pOfk/jMZK#mgnF+=\c^0.\4g,paca5X6YC,pklB0/"_%-n$`%,pOW_-mKr].Om)"+>,2r+<VdL-nd5)#mr:3+<Vd5/g)Vs5X7R\5X7S"+=ng(-7CJh-9sg]-71&d5X7R]-9sg]/1N%m/hSb//hSb/5X6VF+>,'-/gDni+:/>]/g)es5X7R]5X7S"-m0W^+<W3]-7C>d5X7R],pklB/hAJ#+<VdL+<VdL+<VdL.P*1p-m^)d-9sgG.Nfi`#mgqi0-Dej5X7S"+=]WA+=JQd0.&"s,;1T#5UIg(-mh2E5X7R]5X7S"5X7S"/1Ml0/hSb/-8-o&5X7S"5X7S",q^;g+<Ust+<VmO5X7RZ0.K4P/g)H*0.nOq/1rJ%0.\S+/hAJ*.OZr$5X7S"5X7S"5X7S"5X7R\5X7S"/gEVH5X7RZ-9sg]$7-fI0-DAD5UITr5X7S"-pU$_+<s,t.OHJl5X7R]-8-T/5X7S"/gVes5X6VH5X7S"5VFEK/1;i1/1_nd/hSb-,q:#[,="LZ#mr.)/g)8]5X7R]5X7S"5X7S",q(/m5X7S"+>+m(/0H&X,="L@.OIDG5UJ*+5X7S",;(Mo5X7S"5X6YL5X6_D0.8/4/1)br$7mhQ+>5,c5U[`t,pjrc5X7R]+=o/m-mLu.5X7S"+<VdX+<VdL5X6P:5UJ$85VF6,5X7S",pO]e5X7S"+<W't.NfiV5X7S",qLB./g)bm+<W<E,:kJm-9sg]0/"^u5X7RZ5U@O+5UJ`]/grtM+<VdL5X6YI0.JS&,p4<[+=]WA5U@Nq5X7S"+<Vsq+<VdL5X6_?/h/7r-7(8s0-CTS5X6tU+<W3^5X6YE+<W3[00h05-7UPh5X7S"5X6Y@-m^)a-9rk*5VF605X7S"+>,!+5X7RZ5X6Y@,pam'5X7S"/1*VI5Un08,mkkM5UJ*0-8$Dc,="LZ5X6tF-7(oB-9sg]+<W9i-nd+o/1N;$0.n@i5X7R]5X7S"/3lHc/gr%r5X6VK5UIs*,:GfB/hSb),:4ro$84Xo-8$T0-8$Df-9sg]+<VdV5UJ-,5X7S"5X7S"5X7S"-9sg]0-`_I5X6VD5X7S"5X7S"+<W3^5X7R_5X7S"5X7S"5V+QR5X7S".OHbm/1)\N/g)Gd+<W-\5VF6&/
